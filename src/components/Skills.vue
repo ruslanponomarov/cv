@@ -17,7 +17,7 @@ import Section from './Section.vue'
           <th>Tooling</th>
           <td>
             Playwright, Selenium, Selenide, Postman, Swagger, JMeter, BlazeMeter,
-            Jenkins, GitHub Actions, Jira, TestRail / Testomat.io, Git, AWS, Azure.
+            Jenkins, GitHub Actions, Jira, Testomat.io
           </td>
         </tr>
         <tr>
