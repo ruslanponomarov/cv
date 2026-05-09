@@ -30,6 +30,7 @@ import ExperienceItem from './ExperienceItem.vue';
           Automated ~60% of regression tests with Java‑based UI automation, reduced regression cycle by 3 days, validated dynamic pricing engine and document generation for policies and contracts.
         </li>
         <li>
+          <b> Example Playwright Smoke Tests: https://rockgoat.github.io/tip-used-tests/</b>
           <b>4. TIP Group Logistics Platform (2022 – 2026)</b> – multi‑language transportation management.  
           Performed API testing for headless Drupal CMS with Next.js frontend, validated localization for 5+ languages and executed functional, non‑functional and security testing of booking and fleet modules.
         </li>
